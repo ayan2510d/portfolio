@@ -1,0 +1,202 @@
+@media (max-width: 992px){
+    
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    position: sticky; top: 0; z-index: 100;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: black;
+    
+    height: 10vh;
+}
+.navlink{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.navlink li{
+    list-style: none;
+    font-size: 20px;
+    margin-right: 10px;
+    color:white;
+    
+}
+.logo{
+    color: white;
+}
+.logo span{
+    color: #1A43BF;
+    border-bottom: 2px solid #1A43BF;
+}
+.nav-links li:hover{
+    color: #1A43BF;
+    border-bottom: 2px solid #1A43BF;
+}
+/* navbar end */
+
+/* hero sec strt */
+.main{
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+}
+
+.hero{
+    margin-left: 100px;
+}
+.hero p {
+    margin-right: 50px;
+}
+.hero h3{
+    font-size: 40px;
+    color: #1A43BF;
+}
+
+.hero-img{
+    height: 450px;
+    width: 400px;
+    border-radius: 50%;
+}
+
+.btn-hire{
+    margin-top: 15px;
+    background-color: #1A43BF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.btn-pro{
+    margin-top: 15px;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.icons i {
+    font-size: 20px;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+
+.icons i:hover{
+    transform: scale(1.5);
+    color: #1A43BF;
+}
+/* <!-- hero section end--> */
+
+/* project sec strt */
+.project{
+    text-align: center;
+    margin-top: 100px;
+}
+
+.pro_sec p {
+    margin-left: 100px;
+    margin-right: 100px;
+    font-size: medium;
+}
+
+.pro_sec h1{
+    font-weight: bold;
+
+} 
+.pro_cards .card{
+    margin-top: 50px;
+}
+
+.icon{
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.ser_cards .card{
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+
+/* project sec end */
+
+/* about sec start */
+#pic1{
+    height: 200px;
+    width: 200px;
+    border-radius: 50% 50% 0% 50%;
+}
+#pic2{
+    height: 200px;
+    width: 200px;
+    border-radius: 50% 50% 50% 0%;
+}
+#pic3{
+    height: 200px;
+    width: 200px;
+    border-radius: 50% 0;
+}
+#pic4{
+    height: 200px;
+    width: 200px;
+    border-radius: 0% 50% 50% 50%;
+}
+.about{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px
+}
+
+.about-right h1{
+    font-weight: bold;
+
+}
+
+.about-right ul li {
+    font-size: medium;
+}
+
+.btn-about{
+    background-color: #1A43BF;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    padding: 10px 15px;
+    margin-left: 35px;
+}
+    
+
+/* about sec end */
+/* contacsec start */
+
+
+
+.contact-container { max-width: 500px; margin: auto; padding: 20px; }
+input, textarea { width: 100%; padding: 10px; margin-top: 5px; }
+.btn-contact{
+    background-color: #1A43BF;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    padding: 10px 50px;
+    margin-right: 45px;
+}
+
+/* contact sec end */
+html{
+    scroll-behavior: smooth;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+    
